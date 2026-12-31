@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "costumemod",
+    "name": "Costume Mod",
+    "description": "24 ta kasb va qahramon kostyumi (3D).",
+    "version": "1.0.0",
+    "mcversion": "1.12.2",
+    "authorList": [
+      "You"
+    ]
+  }
+]
